@@ -30,8 +30,10 @@ happy with the confidence level.
 - **PRE-FILLED** — was already in the sheet; kept as-is (a few were re-verified).
 
 ## Coverage
-- **58 of 123** rows now have a name (**52 newly researched** + 6 pre-filled).
-  - HIGH: 21 · MEDIUM: 10 · FIRST-NAME: 16 · LOW: 5 · PRE-FILLED: 6
+- **62 of 120** rows now have a name (**56 newly researched** + 6 pre-filled); 58 still blank.
+  - HIGH: 22 · MEDIUM: 11 · FIRST-NAME: 18 · LOW: 5 · PRE-FILLED: 6
+- Note: row 31 "Atwell Roofing & Building Ltd" (atwellroofing.co.uk) resolves to a
+  Wiltshire company (Chippenham/Bath), not Cambridge — the lead looks mis-located.
 - The rest could not be verified. Most of the blanks are small sole-trader /
   trading-name businesses with no distinct Companies House registration and no
   owner name published anywhere indexable — several generic "[Placename] Roofing"
